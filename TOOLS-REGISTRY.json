@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-23",
+  "law": "Own copy every tool, free, automated, GitHub; rotate free accounts $0; never tell owner needs tokens",
+  "tools": [
+    {
+      "tool": "Golpo AI",
+      "used_for": "animated whiteboard explainers",
+      "paid_limits": "paid credits/watermark",
+      "own_copy_status": "done",
+      "own_copy": "whiteboard-forge",
+      "github": "https://github.com/lentjay-AI-tech/whiteboard-forge",
+      "free_rotation": "own code; Gemini TTS key pool, Piper/edge fallback",
+      "automation_watchdog": "dashboard + pipeline-core law, 23 pipelines",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "Zeely",
+      "used_for": "AI ads",
+      "paid_limits": "$59-995/mo + ad-spend fee",
+      "own_copy_status": "done",
+      "own_copy": "adforge",
+      "github": "https://github.com/lentjay-AI-tech/adforge",
+      "free_rotation": "own code $0",
+      "automation_watchdog": "queue->gate->render, watchdog",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "Blender (+Rea unclarified)",
+      "used_for": "3D editor/animation",
+      "paid_limits": "free OSS; paid addons",
+      "own_copy_status": "done*",
+      "own_copy": "forgeblend-studio",
+      "github": "https://github.com/lentjay-AI-tech/forgeblend-studio",
+      "free_rotation": "own web editor",
+      "automation_watchdog": "static/Pages; *no true CSG/Cycles/sculpt-multires; Rea unclarified, do not guess",
+      "next_build_order": "clarify Rea"
+    },
+    {
+      "tool": "vidIQ",
+      "used_for": "YouTube SEO/scoring",
+      "paid_limits": "Boost canceled Dec21, 0 subs",
+      "own_copy_status": "done",
+      "own_copy": "pipeline-core vidiq_gate.py+judge_qa_vidiq.py+our_vidiq_panel_gate.py",
+      "github": "https://github.com/lentjay-AI-tech/video-pipeline",
+      "free_rotation": "own gate 0 credits, never real vidIQ",
+      "automation_watchdog": "pre-upload >90 gate",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "NotebookLM",
+      "used_for": "notebooks/podcasts/cinematic",
+      "paid_limits": "source/Studio caps",
+      "own_copy_status": "building",
+      "own_copy": "notebooklm-forge scaffold (this repo)+our-notebooklm spec",
+      "github": "https://github.com/lentjay-AI-tech/tool-forge",
+      "free_rotation": "Gemini free-key pool; Piper/edge fallback",
+      "automation_watchdog": "queue+watchdog scaffold",
+      "next_build_order": "1"
+    },
+    {
+      "tool": "Google Flow/Veo",
+      "used_for": "AI video clips",
+      "paid_limits": "credits/account, 10 accounts",
+      "own_copy_status": "building",
+      "own_copy": "flow prompt export whiteboard-forge; ACCOUNT-ROTATION-LAW",
+      "github": "",
+      "free_rotation": "rotate 10 accounts $0",
+      "automation_watchdog": "rotation automator queued",
+      "next_build_order": "2"
+    },
+    {
+      "tool": "Gemini TTS",
+      "used_for": "narration (Algenib etc)",
+      "paid_limits": "quota/429 per key",
+      "own_copy_status": "building",
+      "own_copy": "whiteboard-forge voices + key pool",
+      "github": "",
+      "free_rotation": "banked keys/account rotate on 429",
+      "automation_watchdog": "key-pool service queued",
+      "next_build_order": "3"
+    },
+    {
+      "tool": "ElevenLabs",
+      "used_for": "TTS",
+      "paid_limits": "paid",
+      "own_copy_status": "banned",
+      "own_copy": "Gemini/Piper/edge",
+      "github": "",
+      "free_rotation": "never use",
+      "automation_watchdog": "gate blocks",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "Google Vids",
+      "used_for": "explainer video",
+      "paid_limits": "account limits",
+      "own_copy_status": "building",
+      "own_copy": "NotebookLM/Flow route",
+      "github": "",
+      "free_rotation": "rotate accounts",
+      "automation_watchdog": "pipeline",
+      "next_build_order": "6"
+    },
+    {
+      "tool": "YouTube Studio/API",
+      "used_for": "upload/metadata",
+      "paid_limits": "API quota, Studio manual",
+      "own_copy_status": "building",
+      "own_copy": "pipeline-core upload laws",
+      "github": "",
+      "free_rotation": "quota rotation; Studio fallback 5 parallel",
+      "automation_watchdog": "12h private checker",
+      "next_build_order": "4"
+    },
+    {
+      "tool": "GitHub Actions",
+      "used_for": "render/CI",
+      "paid_limits": "private billing-blocked",
+      "own_copy_status": "building",
+      "own_copy": "fleet-render-probe",
+      "github": "https://github.com/lentjay-AI-tech/fleet-render-probe",
+      "free_rotation": "public free minutes",
+      "automation_watchdog": "watchdog/pipeline",
+      "next_build_order": "4"
+    },
+    {
+      "tool": "Stripe",
+      "used_for": "payment links",
+      "paid_limits": "% per sale",
+      "own_copy_status": "keep-vendor",
+      "own_copy": "stripe-delivery-fix",
+      "github": "",
+      "free_rotation": "cannot clone payments; own delivery layer",
+      "automation_watchdog": "webhook delivery queued",
+      "next_build_order": "5"
+    },
+    {
+      "tool": "Beehiiv",
+      "used_for": "newsletter",
+      "paid_limits": "paid tiers",
+      "own_copy_status": "keep-vendor",
+      "own_copy": "Emma handles",
+      "github": "",
+      "free_rotation": "free tier; own capture/export queued",
+      "automation_watchdog": "export list",
+      "next_build_order": "6"
+    },
+    {
+      "tool": "Postiz",
+      "used_for": "cross-posting",
+      "paid_limits": "paywall canceled",
+      "own_copy_status": "done",
+      "own_copy": "our-postiz FleetPost",
+      "github": "",
+      "free_rotation": "own queue",
+      "automation_watchdog": "run-due cron read-back",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "Todoist/Linear/Google Tasks",
+      "used_for": "fleet tracking",
+      "paid_limits": "free tiers",
+      "own_copy_status": "keep-vendor",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "free, 3 systems by design",
+      "automation_watchdog": "unified tracker low",
+      "next_build_order": "8"
+    },
+    {
+      "tool": "Zapier",
+      "used_for": "automation glue",
+      "paid_limits": "task limits",
+      "own_copy_status": "queued",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "replace Actions/cron $0",
+      "automation_watchdog": "migrate jobs",
+      "next_build_order": "7"
+    },
+    {
+      "tool": "Notion",
+      "used_for": "second brain",
+      "paid_limits": "free tier",
+      "own_copy_status": "queued",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "export GitHub/Drive",
+      "automation_watchdog": "scheduled export",
+      "next_build_order": "9"
+    },
+    {
+      "tool": "Claude",
+      "used_for": "AI assistant",
+      "paid_limits": "Pro paused failed renewal",
+      "own_copy_status": "keep-vendor",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "rotate free $0",
+      "automation_watchdog": "rotation",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "Shopify",
+      "used_for": "tecCORE shop in records",
+      "paid_limits": "paid plan",
+      "own_copy_status": "keep-vendor",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "Stripe primary; verify need",
+      "automation_watchdog": "-",
+      "next_build_order": "9"
+    },
+    {
+      "tool": "Amazon Associates/Etsy/Kalshi",
+      "used_for": "affiliate/marketplace",
+      "paid_limits": "program rules",
+      "own_copy_status": "keep-vendor",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "cannot clone; Kalshi $0 deposit",
+      "automation_watchdog": "link automation",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "TextNow",
+      "used_for": "numbers",
+      "paid_limits": "trial ends Dec24 2026",
+      "own_copy_status": "keep-vendor",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "free rotation",
+      "automation_watchdog": "-",
+      "next_build_order": "-"
+    },
+    {
+      "tool": "Canva/CapCut/Descript/Opus/Pictory/InVideo/Runway/Kling/Midjourney/Ideogram/Perplexity",
+      "used_for": "-",
+      "paid_limits": "-",
+      "own_copy_status": "not-in-records",
+      "own_copy": "",
+      "github": "",
+      "free_rotation": "grep MEMORY+topics 2026-12-23: 0 hits, do not invent; thumbnails=thumbnail-pipeline",
+      "automation_watchdog": "",
+      "next_build_order": "-"
+    }
+  ]
+}
