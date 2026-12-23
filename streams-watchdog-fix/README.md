@@ -32,8 +32,8 @@ watchdog.sh -> ~/workspace/24-7-streams/watchdog.sh, then kill the
 Live 4/5 (API-verified 2026-12-23): CFB retailers UGmhP-uEFTk, CFB tech
 Mc0YbRW3w7w, CFB airlines VWVnT-boehc, SSC main tdYD0f14cMg. RHR factories
 IvJepR6ouSE complete (blank/static gate, no real footage).
-Orphan ready duplicates 20 (5/slug, owner exact approval to delete):
-retailers ADBwBXHf3EA uaJAiFOw9qU GPCgI5LgYWc ZiG6Dvc4-Pc gVqLKqDiFbc;
-tech m2r5mFC2jmw Qtg-l6h8dnM 0Z5Y2zKDDF0 GdRo1AQviQ0 PVunyEXH1ik;
-airlines sOUnqR1UG_Y RaOAE9kb9S4 bsnpc_KY4SE itZ-qJK_Q2U rNjdxUlE4B4;
-ssc 8fz_EJB7Cdg E_APmQX9shA gU_k_rV0PlI 3sFWrziJdes 4EPXhffwnlA.
+Orphan ready duplicates 24 (6/slug, owner exact approval to delete):
+retailers YdgfRC1wOAA ADBwBXHf3EA uaJAiFOw9qU GPCgI5LgYWc ZiG6Dvc4-Pc gVqLKqDiFbc;
+tech 9vkeyKP-dWk m2r5mFC2jmw Qtg-l6h8dnM 0Z5Y2zKDDF0 GdRo1AQviQ0 PVunyEXH1ik;
+airlines 4q8f7c7uhNQ sOUnqR1UG_Y RaOAE9kb9S4 bsnpc_KY4SE itZ-qJK_Q2U rNjdxUlE4B4;
+ssc AGgsd1Y1AZ0 8fz_EJB7Cdg E_APmQX9shA gU_k_rV0PlI 3sFWrziJdes 4EPXhffwnlA.
