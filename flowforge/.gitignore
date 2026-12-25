@@ -1,0 +1,6 @@
+*.mp4
+queue.json
+ledger.json
+out/
+.tmp/
+__pycache__/
