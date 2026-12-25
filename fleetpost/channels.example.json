@@ -1,0 +1,11 @@
+{
+  "example-channel": {
+    "youtube": "example-handle",
+    "tiktok": "example-handle",
+    "instagram": "example-handle",
+    "facebook": "example-page",
+    "x": "example-handle",
+    "threads": "example-handle",
+    "pinterest": "example-handle"
+  }
+}
