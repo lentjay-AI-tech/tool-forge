@@ -1,0 +1,30 @@
+name: tsf101-shrink4k-20261226
+on: {workflow_dispatch: {}}
+jobs:
+  shrink4k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null && pip install -q pillow
+      - name: fetch bundle
+        env: {GH_TOKEN: "${{ github.token }}", PASS: "${{ secrets.TSF101_SHRINK_PASS }}"}
+        run: |
+          gh release download tsf101-shrink4k-20261226 -R lentjay-AI-tech/tool-forge -p bundle.tgz.enc
+          openssl enc -d -aes-256-cbc -pbkdf2 -in bundle.tgz.enc -out bundle.tgz -pass env:PASS
+          mkdir work && tar xzf bundle.tgz -C work
+      - name: shrink + capped 4K + gates
+        working-directory: work
+        run: python3 run_chain.py
+      - name: encrypt outputs
+        env: {PASS: "${{ secrets.TSF101_SHRINK_PASS }}"}
+        run: |
+          mkdir -p outpkg
+          cp work/outputs/qc.json outpkg/
+          cp work/tsf-day101-build/staged_renders/TSF_Ep101_Daily_Trilogy_1080p-shrunk.mp4 outpkg/ || true
+          cp work/tsf-day101-build/staged_renders/TSF_Ep101_Daily_Trilogy_4K.mp4 outpkg/ || true
+          cp work/tsf-day101-build/staged_renders/*.json outpkg/ || true
+          tar czf outputs.tgz -C outpkg .
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in outputs.tgz -out outputs.tgz.enc -pass env:PASS
+          ls -lh outputs.tgz.enc; cat work/outputs/qc.json
+      - uses: actions/upload-artifact@v4
+        with: {name: tsf101-shrink4k-outputs, path: outputs.tgz.enc, retention-days: 7}
